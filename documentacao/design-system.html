@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System — Adoteme</title>
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/componentes.css" />
+    <link rel="stylesheet" href="../css/responsivo.css" />
+    <style>
+      /* estilos só desta página de documentação */
+      .ds-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-4); }
+      .ds-swatch { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; }
+      .ds-swatch div { height: 72px; }
+      .ds-swatch p { padding: var(--space-3); font-size: var(--text-sm); }
+      .ds-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); margin-block: var(--space-4); }
+      .ds-space { height: 16px; background: var(--color-primary); border-radius: 4px; }
+      .ds-section h2 { margin-bottom: var(--space-4); }
+      .ds-section h3 { margin-block: var(--space-5) var(--space-2); }
+      code { font-size: var(--text-sm); background: var(--color-surface-soft); padding: 0 var(--space-1); border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="" width="34" height="34" /> Adoteme</a>
+        <a class="btn btn--outline btn--sm" href="../index.html">Voltar ao site</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section page-intro">
+        <h1>Design System</h1>
+        <p>Tokens e componentes do Adoteme, para quem for desenvolver (Dev Handoff). Os valores vêm de <code>css/tokens.css</code> e os componentes de <code>css/componentes.css</code>. O que aparece aqui é o CSS real do site.</p>
+      </section>
+
+      <section class="section section--flush-top ds-section" aria-labelledby="ds-cores">
+        <h2 id="ds-cores">Cores</h2>
+        <div class="ds-grid">
+          <div class="ds-swatch"><div style="background: var(--color-primary)"></div><p><strong>--color-primary</strong><br />#7262A6 · 5,23:1 com branco<br />Botões e destaques</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-primary-dark)"></div><p><strong>--color-primary-dark</strong><br />#5F4F8A · 7,07:1<br />Hover, links, foco</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-primary-light)"></div><p><strong>--color-primary-light</strong><br />#EDE9F7<br />Fundos de tag e chip</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-text)"></div><p><strong>--color-text</strong><br />#2E2A3D · 13,86:1<br />Títulos e texto</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-text-muted)"></div><p><strong>--color-text-muted</strong><br />#5C566F · 6,96:1<br />Texto secundário</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-border-strong)"></div><p><strong>--color-border-strong</strong><br />#8C86A3 · 3,47:1<br />Borda de campo</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-success)"></div><p><strong>--color-success</strong><br />#236B43 · 6,45:1<br />Saúde em dia, envio ok</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-error)"></div><p><strong>--color-error</strong><br />#C9302C · 5,33:1<br />Erros de formulário</p></div>
+          <div class="ds-swatch"><div style="background: var(--color-heart)"></div><p><strong>--color-heart</strong><br />#E8544E · 3,61:1<br />Ícone de favorito</p></div>
+        </div>
+      </section>
+
+      <section class="section section--flush-top ds-section" aria-labelledby="ds-tipo">
+        <h2 id="ds-tipo">Tipografia</h2>
+        <p><strong>Poppins</strong> (600/700) nos títulos e botões. <strong>Nunito Sans</strong> (400/600/700) no texto. Menor tamanho usado: 13px (<code>--text-xs</code>).</p>
+        <h1>h1 · --text-2xl</h1>
+        <h2>h2 · --text-xl</h2>
+        <h3>h3 · --text-lg (1,15rem)</h3>
+        <p>Corpo · --text-md (16px), altura de linha 1,55, no máximo 65 caracteres por linha.</p>
+        <p class="pet-meta">Legenda · --text-sm (14px)</p>
+      </section>
+
+      <section class="section section--flush-top ds-section" aria-labelledby="ds-espaco">
+        <h2 id="ds-espaco">Espaçamento e raio</h2>
+        <p>Escala de 4px: <code>--space-1</code> 4px · <code>--space-2</code> 8px · <code>--space-3</code> 12px · <code>--space-4</code> 16px · <code>--space-5</code> 24px · <code>--space-6</code> 32px · <code>--space-7</code> 48px.</p>
+        <div class="ds-row">
+          <div class="ds-space" style="width: 4px"></div><div class="ds-space" style="width: 8px"></div><div class="ds-space" style="width: 12px"></div><div class="ds-space" style="width: 16px"></div><div class="ds-space" style="width: 24px"></div><div class="ds-space" style="width: 32px"></div><div class="ds-space" style="width: 48px"></div>
+        </div>
+        <p>Raios: <code>--radius-sm</code> 8px (campos) · <code>--radius-md</code> 16px (cards) · <code>--radius-lg</code> 28px (painéis) · <code>--radius-pill</code> (botões e chips).</p>
+      </section>
+
+      <section class="section section--flush-top ds-section" aria-labelledby="ds-comp">
+        <h2 id="ds-comp">Componentes</h2>
+
+        <h3>Botões</h3>
+        <div class="ds-row">
+          <button class="btn btn--primary" type="button">Primário</button>
+          <button class="btn btn--outline" type="button">Contorno</button>
+          <button class="btn btn--primary btn--sm" type="button">Pequeno</button>
+          <button class="btn btn--primary" type="button" disabled>Desabilitado</button>
+        </div>
+        <p>Estados: <code>:hover</code> sobe 2px e escurece, <code>:focus-visible</code> contorno de 3px, <code>:disabled</code> cinza sem sombra. Altura mínima de 44px.</p>
+
+        <h3>Chips e etiquetas</h3>
+        <div class="ds-row">
+          <button class="filter-chip" type="button" aria-pressed="true">Filtro ativo</button>
+          <button class="filter-chip" type="button" aria-pressed="false">Filtro</button>
+          <span class="pet-tag">Gato</span>
+          <span class="eyebrow-tag">Etiqueta de seção</span>
+          <span class="health-badge health-badge--ok">✓ Vacinada</span>
+          <span class="health-badge health-badge--pending">◷ Castração agendada</span>
+        </div>
+
+        <h3>Campos de formulário</h3>
+        <div class="two-col">
+          <div class="form-field">
+            <label for="ds-normal">Normal</label>
+            <input id="ds-normal" type="text" placeholder="Texto de exemplo" />
+            <span class="field-hint">Dica abaixo do campo</span>
+          </div>
+          <div class="form-field">
+            <label for="ds-erro">Com erro</label>
+            <input id="ds-erro" type="email" value="ana@" aria-invalid="true" aria-describedby="ds-erro-msg" />
+            <span class="field-error" id="ds-erro-msg">Confira o e-mail. Exemplo: nome@email.com</span>
+          </div>
+        </div>
+
+        <h3>Alertas</h3>
+        <div class="form-grid">
+          <div class="alert alert--success"><p>Pedido enviado! A resposta chega em até 48 horas.</p></div>
+          <div class="alert alert--error"><p>Falta corrigir 2 campos.</p></div>
+          <div class="alert alert--info"><p>Ative o JavaScript para ver a lista de pets.</p></div>
+        </div>
+
+        <h3>Card de pet</h3>
+        <div class="pet-grid" id="ds-card"></div>
+      </section>
+    </main>
+
+    <script src="../js/dados.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+      // o card usa as mesmas funções do site, com o caminho das imagens ajustado
+      const exemplo = { ...PETS[0], foto: "../" + PETS[0].foto };
+      document.getElementById("ds-card").innerHTML = cardPetHTML(exemplo).replace('href="pet.html', 'href="../pet.html');
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+/* base.css — estilos de elementos HTML puros (sem classe) e utilitários */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height); /* âncoras não ficam embaixo do header fixo */
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--line-height);
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+h1 { font-size: var(--text-2xl); }
+h2 { font-size: var(--text-xl); }
+h3 { font-size: var(--text-lg); }
+
+p {
+  color: var(--color-text-muted);
+  max-width: 65ch; /* linhas curtas leem melhor */
+}
+
+/* foco visível em tudo que é interativo (navegação por teclado) */
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* esconde da tela, mas mantém para leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* link "Pular para o conteúdo": aparece só quando recebe foco */
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: 50;
+  background: var(--color-primary-dark);
+  color: var(--color-text-on-dark);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: var(--weight-bold);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+/* quem pediu menos movimento no sistema não vê animações */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

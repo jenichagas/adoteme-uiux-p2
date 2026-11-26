@@ -1,0 +1,212 @@
+/* layout.css — macro layout: estrutura das páginas (Grid) e das faixas (Flexbox).
+   Mobile first: aqui fica o layout de celular; o responsivo.css abre as colunas. */
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+.section {
+  padding-block: var(--space-section);
+}
+
+.section--flush-top {
+  padding-top: 0;
+}
+
+.section--flush-bottom {
+  padding-bottom: 0;
+}
+
+/* ---------- Cabeçalho (Flexbox) ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--header-height);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* no celular o menu fica fechado e abre abaixo do cabeçalho */
+.main-nav {
+  position: absolute;
+  top: 100%;
+  left: calc(var(--space-5) * -1);
+  right: calc(var(--space-5) * -1);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-4) var(--space-5) var(--space-5);
+  display: none;
+}
+
+.main-nav.is-open {
+  display: block;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* ---------- Hero (Grid) ---------- */
+.hero {
+  padding-block: clamp(2.5rem, 7vw, 5rem);
+}
+
+.hero-inner {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-content p {
+  margin: var(--space-4) auto var(--space-5);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+.hero-figure img {
+  width: 100%;
+  max-width: 420px;
+  margin-inline: auto;
+  border-radius: 13rem 13rem 0 0;
+}
+
+/* ---------- Títulos de seção ---------- */
+.page-intro h1 + p {
+  margin-top: var(--space-3);
+}
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.section-heading a {
+  font-weight: var(--weight-bold);
+  color: var(--color-primary-dark);
+}
+
+.section-heading a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Grades (CSS Grid) ---------- */
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: var(--space-5);
+}
+
+.two-col,
+.pet-detail,
+.steps-list,
+.value-grid,
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.pet-detail {
+  align-items: start;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+  text-align: center;
+}
+
+/* ---------- Rodapé ---------- */
+.site-footer {
+  margin-top: var(--space-7);
+  padding-block: var(--space-7) var(--space-5);
+  background: var(--color-text);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-grid {
+  margin-bottom: var(--space-6);
+}
+
+.footer-grid h2 {
+  font-size: var(--text-md);
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-3);
+}
+
+.footer-grid p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-grid .brand {
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-3);
+}
+
+.footer-links li {
+  margin-bottom: var(--space-2);
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-links a:hover {
+  color: var(--color-text-on-dark);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  font-size: var(--text-sm);
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.8);
+  max-width: none;
+}
+
+.site-footer :focus-visible {
+  outline-color: var(--color-text-on-dark);
+}

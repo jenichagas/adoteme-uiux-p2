@@ -1,0 +1,38 @@
+/* reset.css — zera as diferenças entre navegadores antes de aplicar o design */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* padding e borda entram na largura (Box Model) */
+  margin: 0;
+  padding: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* o atributo hidden sempre esconde, mesmo em elementos com display definido */
+[hidden] {
+  display: none !important;
+}

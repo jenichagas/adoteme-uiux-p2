@@ -1,0 +1,66 @@
+/* tokens.css — design tokens do Adoteme (Design System)
+   Toda cor, fonte, espaço e raio do site vem daqui. Os componentes
+   nunca usam valores soltos: mudou o token, muda o site inteiro. */
+
+:root {
+  /* ---- Cores: marca ---- */
+  --color-primary: #7262a6;        /* botões e destaques — 5,23:1 com branco */
+  --color-primary-dark: #5f4f8a;   /* hover, links e texto de destaque — 7,07:1 */
+  --color-primary-light: #ede9f7;  /* fundos de tag, chip e hover */
+
+  /* ---- Cores: superfícies e texto ---- */
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7f5fc;
+  --color-border: #e7e3f2;         /* divisórias decorativas */
+  --color-border-strong: #8c86a3;  /* borda de campo de formulário — 3,47:1 (WCAG 1.4.11) */
+  --color-text: #2e2a3d;           /* 13,86:1 com branco */
+  --color-text-muted: #5c566f;     /* texto secundário — 6,96:1 (era #726d85) */
+  --color-text-on-dark: #ffffff;
+
+  /* ---- Cores: estados ---- */
+  --color-heart: #e8544e;
+  --color-success: #236b43;        /* 6,45:1 com branco */
+  --color-success-bg: #e3f3e9;
+  --color-error: #c9302c;          /* 5,33:1 com branco */
+  --color-error-bg: #fdecea;
+
+  /* ---- Tipografia ---- */
+  --font-display: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;   /* 13px — menor tamanho usado (legendas) */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-md: 1rem;        /* 16px — corpo */
+  --text-lg: 1.15rem;
+  --text-xl: clamp(1.5rem, 3vw, 2rem);    /* h2 */
+  --text-2xl: clamp(2rem, 4vw, 2.8rem);   /* h1 */
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --line-height: 1.55;
+
+  /* ---- Espaçamento (escala de 4px) ---- */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 3rem;     /* 48px */
+  --space-section: clamp(2.5rem, 6vw, 4.5rem);
+
+  /* ---- Raios ---- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* ---- Sombra, foco e layout ---- */
+  --shadow-card: 0 10px 30px rgba(60, 45, 100, 0.08);
+  --shadow-hover: 0 16px 34px rgba(60, 45, 100, 0.14);
+  --focus-ring: 3px solid var(--color-primary-dark);
+  --max-width: 1120px;
+  --header-height: 4.5rem;
+  --transition: 0.2s ease;
+}
