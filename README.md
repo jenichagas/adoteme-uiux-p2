@@ -157,7 +157,7 @@ O Figma tem as telas do app (abertura, login, home, favoritos, detalhe, chat e p
 
 ## 5. Design visual e componentes
 
-O Design System está documentado e funcionando em **[`documentacao/design-system.html`](documentacao/design-system.html)**. A página usa o CSS real do site.
+O Design System está documentado e funcionando em **[`documentacao/design-system.html`](https://jenichagas.github.io/adoteme-uiux-p2/documentacao/design-system.html)** (no site publicado). A página usa o CSS real do site.
 
 ### 5.1. Tokens (`css/tokens.css`)
 
