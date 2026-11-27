@@ -7,7 +7,8 @@
 - Jeniffer Silva Chagas — 6924206914
 
 **Site publicado (protótipo navegável):** https://jenichagas.github.io/adoteme-uiux-p2/
-**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet
+**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet  
+**Vídeo de apresentação:** https://youtu.be/d_GglTeMDkc
 
 Este trabalho continua a P1. Na P1 o Adoteme virou um site estático (HTML e CSS). Na P2 o site foi avaliado, testado e refinado: ganhou Design System documentado, interações com JavaScript, formulário com validação, favoritos salvos no navegador e correções de usabilidade e acessibilidade. A seção 9 lista cada mudança e o motivo.
 
@@ -142,7 +143,8 @@ Adoteme
 
 Os wireframes e a identidade visual foram feitos no Figma, no projeto do TCC "Adoteme":
 
-**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet
+**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet  
+**Vídeo de apresentação:** https://youtu.be/d_GglTeMDkc
 
 O Figma tem as telas do app (abertura, login, home, favoritos, detalhe, chat e perfil). O site adapta essas telas para o desktop. Ele mantém a hierarquia do app: foto grande no topo, nome e etiqueta da espécie, atributos em quadros e o responsável no fim. Também aplica:
 
