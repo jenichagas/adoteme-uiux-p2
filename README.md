@@ -143,8 +143,7 @@ Adoteme
 
 Os wireframes e a identidade visual foram feitos no Figma, no projeto do TCC "Adoteme":
 
-**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet  
-**Vídeo de apresentação:** https://youtu.be/d_GglTeMDkc
+**Figma:** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet
 
 O Figma tem as telas do app (abertura, login, home, favoritos, detalhe, chat e perfil). O site adapta essas telas para o desktop. Ele mantém a hierarquia do app: foto grande no topo, nome e etiqueta da espécie, atributos em quadros e o responsável no fim. Também aplica:
 
